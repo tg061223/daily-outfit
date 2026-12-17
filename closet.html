@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Outfit - My Closet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="closet">
+  <nav>
+    <a class="brand" href="index.html">Daily Outfit</a>
+    <div><a href="index.html">Today</a><a class="active" href="closet.html">My Closet</a><a href="about.html">How It Works</a></div>
+  </nav>
+  <main>
+    <h1>My Closet</h1>
+    <p class="sub">Save your clothes once. They stay in this browser.</p>
+    <form id="add-form" class="card">
+      <label>Name <input id="name" placeholder="e.g. Oxford shirt" maxlength="40" required></label>
+      <label>Type
+        <select id="type">
+          <option value="top">Top</option>
+          <option value="bottom">Bottom</option>
+          <option value="outer">Outerwear</option>
+          <option value="shoes">Shoes</option>
+        </select>
+      </label>
+      <label>Color <select id="color"></select></label>
+      <label>Season
+        <select id="season">
+          <option value="all">All seasons</option>
+          <option value="summer">Summer</option>
+          <option value="winter">Winter</option>
+        </select>
+      </label>
+      <button type="submit">Add</button>
+    </form>
+    <div class="actions">
+      <label>Filter
+        <select id="filter">
+          <option value="all">Everything</option>
+          <option value="top">Tops</option>
+          <option value="bottom">Bottoms</option>
+          <option value="outer">Outerwear</option>
+          <option value="shoes">Shoes</option>
+        </select>
+      </label>
+      <button id="sample" class="secondary">Load sample closet</button>
+    </div>
+    <p id="message" class="message"></p>
+    <div id="items" class="grid"></div>
+  </main>
+  <footer>Made by Taegeon Yun</footer>
+  <script src="script.js"></script>
+</body>
+</html>

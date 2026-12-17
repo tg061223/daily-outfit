@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Outfit - Today</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="today">
+  <nav>
+    <a class="brand" href="index.html">Daily Outfit</a>
+    <div><a class="active" href="index.html">Today</a><a href="closet.html">My Closet</a><a href="about.html">How It Works</a></div>
+  </nav>
+  <main>
+    <h1>What should I wear today?</h1>
+    <p class="sub" id="date"></p>
+    <div class="card">
+      <label for="weather">Today's weather</label>
+      <select id="weather">
+        <option value="hot">Hot</option>
+        <option value="mild" selected>Mild</option>
+        <option value="cold">Cold</option>
+      </select>
+    </div>
+    <p id="message" class="message"></p>
+    <div id="outfit" class="grid"></div>
+    <div class="actions">
+      <button id="another">Show another</button>
+      <button id="wear" class="secondary">I'll wear this</button>
+    </div>
+    <h2>Recently worn</h2>
+    <ul id="history"></ul>
+  </main>
+  <footer>Made by Taegeon Yun</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f7f5f1; color: #222; line-height: 1.5; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 20px; background: #1f2a44; }
+nav a { color: #cfd5e3; text-decoration: none; margin-right: 16px; }
+nav a.active { color: #fff; border-bottom: 2px solid #e0b15e; }
+nav .brand { color: #fff; font-weight: 700; }
+main { max-width: 760px; margin: 0 auto; padding: 20px 16px; }
+h1 { margin-bottom: 0; }
+h2 { font-size: 1.1rem; }
+.sub { color: #666; margin-top: 4px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: end; box-shadow: 0 2px 8px #0000000f; }
+.card.block { display: block; }
+label { font-size: .9rem; }
+input, select { font: inherit; padding: 7px; margin-left: 4px; border: 1px solid #bbb; border-radius: 8px; max-width: 100%; }
+button { font: inherit; padding: 9px 16px; border: 0; border-radius: 8px; background: #1f2a44; color: #fff; cursor: pointer; }
+button.secondary { background: #e0b15e; color: #222; }
+button.delete { background: none; color: #b3261e; padding: 4px; }
+button:disabled { opacity: .4; cursor: default; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin: 16px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-top: 12px; }
+.item { background: #fff; border-radius: 12px; padding: 12px; box-shadow: 0 2px 8px #0000000f; overflow-wrap: anywhere; }
+.swatch { height: 70px; border-radius: 8px; border: 1px solid #00000022; margin-bottom: 8px; }
+.item small { display: block; color: #666; text-transform: capitalize; }
+.message { color: #8a5a00; min-height: 1.5em; }
+footer { text-align: center; color: #888; padding: 24px; font-size: .85rem; }
