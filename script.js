@@ -1,10 +1,10 @@
 // All data is kept in the browser with localStorage.
 const COLORS = {
-  black: "#222222", white: "#ffffff", gray: "#9a9a9a", navy: "#1f2a44", beige: "#d8c3a5",
+  charcoal: "#3a3f44", black: "#222222", white: "#ffffff", gray: "#9a9a9a", navy: "#1f2a44", beige: "#d8c3a5",
   brown: "#7a5230", khaki: "#8a8a5c", blue: "#3b6fb6", "sky blue": "#9fd0ee", red: "#c0392b",
   pink: "#f2a7bd", yellow: "#f2d15c", green: "#2e8b57", purple: "#7d5ba6", orange: "#e67e22"
 };
-const NEUTRALS = ["black", "white", "gray", "navy", "beige"];
+const NEUTRALS = ["charcoal", "black", "white", "gray", "navy", "beige"];
 // Non-neutral pairs that still look good together.
 const GOOD_PAIRS = ["blue|brown", "blue|khaki", "brown|green", "brown|khaki", "blue|sky blue",
   "pink|sky blue", "blue|yellow", "brown|orange", "green|khaki", "pink|purple"];
