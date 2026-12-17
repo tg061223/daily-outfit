@@ -15,7 +15,7 @@ A web service that saves your clothes by type and color and recommends an outfit
 2. Open `index.html` in a browser, or run `python -m http.server` and visit http://localhost:8000.
 
 ## Deployment
-Vercel URL: ADD-YOUR-URL-HERE
+Vercel URL: [ADD-YOUR-URL-HERE](https://daily-outfit-two.vercel.app/)
 
 ## Author
 Taegeon Yun
